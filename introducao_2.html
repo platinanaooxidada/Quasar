@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Jogo de montar foguete.">
-  <title>Saturn V - Introdução</title>
+  <title>Introdução Saturn V · Quasar</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -95,8 +95,7 @@
     }
 
 /* =========================================================
-   SATURN V — estilos
-   Tema: espaço profundo, azul e roxo
+   SATURN V  estilos
    ========================================================= */
 
 
@@ -156,9 +155,7 @@
 
 
 /* =========================================================================
-   SATURN V — REDESIGN 2026 · "Mission Control / Observatório"
-   Camada visual adicionada ao final: só sobrescreve aparência.
-   Nenhuma classe/ID usada pelo JavaScript foi renomeada ou removida.
+   SATURN V 
    ========================================================================= */
 
 html, body { background: #03060f; }
@@ -177,7 +174,6 @@ body.is-intro { overflow: hidden; }
 
 /* ---------- painéis ---------- */
 
-/* cantoneiras de "instrumento" */
 
 
 /* ---------- botões ---------- */
@@ -186,7 +182,7 @@ body.is-intro { overflow: hidden; }
 /* ---------- hangar ---------- */
 
 
-/* ---------- missão: destinos com planetas realistas ---------- */
+/* ---------- missão: destinos com planetas ---------- */
 
 
 /* gira-se a textura? não: rotacionar a foto giraria a sombra. Usamos flutuação suave. */
@@ -206,7 +202,7 @@ body.is-intro { overflow: hidden; }
 /* ---------- resultado ---------- */
 
 /* =========================================================================
-   PÁGINA INICIAL — céu original em CSS, sem arte incorporada de terceiros
+   PÁGINA INICIAL  céu original em CSS sem arte de terceiros
    ========================================================================= */
 .sv-intro {
   position: fixed;
@@ -234,7 +230,7 @@ body.is-intro { overflow: hidden; }
   display: block;
   z-index: 0;
 }
-/* Camada de contraste sobre a arte original, sem substituí-la. */
+/* Camada de contraste sobre a arte original sem substituí-la. */
 .sv-intro__veil {
   position: absolute;
   inset: 0;
@@ -421,8 +417,7 @@ body.is-intro #app { opacity: 0; pointer-events: none; }
 
 
 /* ========================================================================
-   SATURN V — RETRO SPACE / CASSETTE FUTURISM DESIGN SYSTEM
-   Camada visual final. Não altera a lógica nem os seletores de interação.
+   SATURN V Camada visual final
    ======================================================================== */
 :root {
   color-scheme: dark;
@@ -450,7 +445,7 @@ html, body { min-height: 100%; background: var(--sv-void-deep); }
 body { color: var(--sv-cream); font-family: var(--sv-body); }
 button, input { font: inherit; }
 
-/* Intro: logotipo em destaque + dossiê Apollo */
+/* Intro: logotipo em destaque + dados do Apollo */
 .sv-intro {
   color: var(--sv-cream);
   background:
@@ -505,7 +500,7 @@ body.is-entering .sv-intro__content { opacity: 0; transform: translateY(-16px) s
 .sv-start:active { transform: translateY(3px); box-shadow: 0 2px 0 #7b321f; }
 .sv-start:focus-visible { outline: 2px solid var(--sv-teal); outline-offset: 6px; }
 
-/* App shell and dot-matrix night sky */
+/* estrutura base do ceu de pontos */
 
 
 .rg-brand__mark .sv-mark { width: 100%; height: 100%; display:block; }
@@ -515,24 +510,15 @@ body.is-entering .sv-intro__content { opacity: 0; transform: translateY(-16px) s
 @keyframes sv-mark-jitter { 0%,100% { translate:0 0; } 25% { translate:1px -1px; } 50% { translate:-1px 1px; } 75% { translate:1px 1px; } }
 
 
-/* Dossier-style panels and segmented corner accents */
-
-
-/* Hangar test bench */
-
-
-/* Mission selection, segmented orbit frames and diagnostic meters */
-
-
 @keyframes sv-orbit-spin { to { transform:rotate(360deg); } }
 
 
 @keyframes sv-launch-pulse { 50% { box-shadow:0 5px 0 #79331f,0 0 18px rgba(235,137,40,.34); } }
 
-/* Flight instrumentation */
+/* intrumentos do voo */
 
 
-/* Mobile adjustments: keep controls, launchbar and HUD inside the viewport */
+/* Ajuste para celular */
 @media (max-width: 859px) {
   .sv-intro { background:radial-gradient(circle,rgba(245,230,196,.095) .8px,transparent 1px) 0 0/18px 18px,linear-gradient(160deg,#101219,#1b1d27 62%,#101219); }
   .sv-intro__veil { background:linear-gradient(180deg,rgba(16,18,25,.34),rgba(16,18,25,.76) 34%,rgba(16,18,25,.97) 74%); }
@@ -669,7 +655,7 @@ h1 {
 </div>
 </section><script type="module">
 // Saturn Rise — original piece (https://ascii.rest/saturn-rise/), MIT License.
-// Source: https://ascii.rest/pieces/saturn-rise.js — included unmodified.
+// Source: https://ascii.rest/pieces/saturn-rise.js arte em ACII de terceiros (código externo)
 const meta = {
     name: "saturn rise",
     category: "scenes",
@@ -689,13 +675,13 @@ const meta = {
     ],
 };
 const W = 200, H = 100;
-const HZ = 70; // the horizon row
-const F = 110; // focal length in cells, for the sky
-const FG = 60; // and a wider one for the ice, so the near plates are not squashed flat
-const CAM = 8; // eye height over the ice
-const SC = [84, 33], SR = 25; // Saturn's centre and radius on screen
-const INC = 0.34, ROLL = 0.14; // the rings open toward us and lean up to the right
-const SUN = [173, 55]; // the sun on screen
+const HZ = 70;
+const F = 110; // distância focal em células, para o céu
+const FG = 60; 
+const CAM = 8; 
+const SC = [84, 33], SR = 25; 
+const INC = 0.34, ROLL = 0.14; 
+const SUN = [173, 55]; 
 const MOON_R = 2.85, MOON_T = 140; // the small moon's orbit, in Saturn radii, and its period
 const DOTS = " ·•●";
 const COVER = [0, 0.3, 0.6, 1];
@@ -1267,9 +1253,9 @@ function saturnRise() {
 
 
 // Página inicial do SATURN V.
-// Renderiza a peça original "Saturn Rise" (ascii.rest, MIT) num <canvas>,
+// Renderiza a peça original "Saturn Rise" num <canvas>,
 // usando os caracteres, a paleta e o movimento produzidos pelo próprio código da peça.
-// Não altera nada do jogo: apenas esconde a tela inicial ao clicar em "Vamos começar".
+// Não altera nada do jogo: apenas esconde a tela inicial ao clicar no botão "Vamos começar"
 const intro = document.getElementById("sv-intro");
 const startBtn = document.getElementById("sv-start");
 const canvas = document.getElementById("sv-saturn");

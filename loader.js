@@ -1,5 +1,5 @@
 (() => {
-  // Nova tela de carregamento do hangar
+  //  tela de carregamento do hangar entre inicial e hangar
   const DESTINO_HANGAR = "jogo_2.html";
 
   const CURIOSIDADES = [

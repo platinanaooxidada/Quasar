@@ -7,6 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=DM+Serif+Display:ital@0;1&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
 <style>
   :root {
     --color-obsidian: #03030a;
@@ -25,7 +26,6 @@
     --font-mono: 'JetBrains Mono', monospace;
     --radius-card: 10px;
     --radius-pill: 9999px;
-    /* kit retrô (mesmas cores da home e das expedições) */
     --cream: #f3dfa6;
     --orange: #e0892f;
     --red: #e8281f;
@@ -34,8 +34,10 @@
     --slate-dark: #2c3a55;
     --navy: #161c2e;
   }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
   html {
     min-height: 100%;
+    scroll-behavior: smooth;
     background-color: #05030a;
     background-image:
       radial-gradient(ellipse 45% 9% at 85% 14%, rgba(130, 80, 210, .15), transparent 100%),
@@ -44,8 +46,6 @@
       radial-gradient(ellipse 45% 8% at 12% 88%, rgba(224, 137, 47, .06), transparent 100%),
       linear-gradient(180deg, #05040a 0, #0a0613 50%, #04030a 100%);
   }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
   body {
     background: transparent;
     overflow-x: hidden;
@@ -59,7 +59,7 @@
     flex-direction: column;
   }
 
-  /* navbar */
+  /*navbar*/
   header {
     position: sticky;
     top: 0;
@@ -67,7 +67,7 @@
     display: flex;
     flex-direction: row;
     align-items: stretch;
-    justify-content: flex-end;      /* troque por flex-start (esquerda) ou center (meio) */
+    justify-content: flex-end;
     background: rgba(3, 3, 10, 0.85);
     backdrop-filter: blur(8px);
     border-bottom: 1px solid rgba(168, 180, 255, 0.2);
@@ -78,7 +78,7 @@
   header ul,
   header nav {
     display: flex;
-    flex-direction: row;            /* um do lado do outro */
+    flex-direction: row;
     flex-wrap: nowrap;
     align-items: stretch;
     gap: .25rem;
@@ -86,13 +86,13 @@
     margin: 0;
     padding: 0;
     line-height: 1;
-    overflow-x: auto;               /* no celular rola para o lado em vez de quebrar */
+    overflow-x: auto;
     scrollbar-width: none;
   }
   header ul::-webkit-scrollbar { display: none; }
   header li {
     display: flex;
-    margin: 0;                      /* anula o margin-bottom do "li" geral */
+    margin: 0;
   }
   header a {
     display: inline-flex;
@@ -121,23 +121,23 @@
   }
   section { scroll-margin-top: 60px; }
 
-  
-  /* Fonte do botão Voltar alterada para Inter */
   .btn-back {
-    font-family: var(--font-body); font-size: 13px; font-weight: 500;
-    color: var(--color-fog); text-decoration: none;
-    border: 1px solid var(--color-graphite); padding: 8px 16px; border-radius: var(--radius-pill);
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--color-fog);
+    text-decoration: none;
+    border: 1px solid var(--color-graphite);
+    padding: 8px 16px;
+    border-radius: var(--radius-pill);
     transition: all 0.2s;
   }
-  .btn-back:hover { color: var(--color-paper-white); border-color: var(--color-fog); }
+  .btn-back:hover {
+    color: var(--color-paper-white);
+    border-color: var(--color-fog);
+  }
 
-  /* =========================================================
-     TELA DE JOGOS — kit retrô (botões PLAY, réguas, abas,
-     molduras e barras de progresso), com as cores da home e
-     das expedições: creme, laranja, vermelho, verde-água e ardósia
-     ========================================================= */
-
-  /* ---------- Banner (mesmas fontes dos banners das outras páginas, conteúdo centralizado) ---------- */
+  /*banner*/
   .jogos-hero {
     position: relative;
     width: 100%;
@@ -167,7 +167,6 @@
   }
   .jogos-hero::before { top: 0; }
   .jogos-hero::after { bottom: 0; }
-
   .hero-kicker {
     display: inline-flex;
     align-items: center;
@@ -198,7 +197,7 @@
     text-shadow: 0 1px 14px rgba(0, 0, 0, .6);
   }
 
-  /* ---------- Grade dos dois jogos ---------- */
+  /*grade dos dois jogos*/
   .split-screen {
     flex: 1;
     display: grid;
@@ -209,8 +208,6 @@
     margin: 0 auto;
     padding: 4.2rem 1.5rem 5rem;
   }
-
-  /* cada jogo é um painel com a moldura creme das expedições (marca laranja em cima, vermelha embaixo) */
   .game-half {
     position: relative;
     display: flex;
@@ -238,8 +235,6 @@
     border-color: rgba(243, 223, 166, .85);
     box-shadow: 0 18px 46px rgba(0, 0, 0, .55);
   }
-
-  /* área da imagem, com cantos de moldura quadrada do kit */
   .game-media {
     position: relative;
     height: 250px;
@@ -255,24 +250,23 @@
     background-position: center;
     transition: transform .6s ease, filter .4s ease;
   }
-  .game-half:hover .game-media::before { transform: scale(1.06); filter: brightness(1.08); }
+  .game-half:hover .game-media::before {
+    transform: scale(1.06);
+    filter: brightness(1.08);
+  }
   .game-media::after {
     content: "";
     position: absolute;
     inset: 0;
     pointer-events: none;
     background:
-      /* cantos abertos creme */
       linear-gradient(var(--cream), var(--cream)) 14px 14px / 22px 2px no-repeat,
       linear-gradient(var(--cream), var(--cream)) 14px 14px / 2px 22px no-repeat,
       linear-gradient(var(--cream), var(--cream)) calc(100% - 14px) 14px / 22px 2px no-repeat,
       linear-gradient(var(--cream), var(--cream)) calc(100% - 14px) 14px / 2px 22px no-repeat,
-      /* véu que funde a foto com o painel */
       linear-gradient(180deg, rgba(12, 15, 25, 0) 45%, #0c0f19 100%);
     background-position: 14px 14px, 14px 14px, right 14px top 14px, right 14px top 14px, 0 0;
   }
-
-  /* selo circular (moldura de círculo do kit: aro creme + arcos laranja e verde-água) */
   .game-badge {
     position: absolute;
     z-index: 3;
@@ -300,7 +294,7 @@
   }
   .game-badge svg { width: 36px; height: 36px; }
 
-  /* ---------- Conteúdo do painel ---------- */
+  /*conteúdo do painel*/
   .game-content {
     position: relative;
     z-index: 1;
@@ -310,8 +304,6 @@
     align-items: flex-start;
     padding: 3.2rem clamp(1.4rem, 3vw, 2.2rem) clamp(1.6rem, 3vw, 2.2rem);
   }
-
-  /* aba do kit: contorno creme, marcador vermelho e número em caixa verde-água */
   .game-tab {
     display: inline-flex;
     align-items: stretch;
@@ -354,7 +346,6 @@
     color: var(--navy);
     background: var(--teal);
   }
-
   .game-title {
     width: 100%;
     margin-bottom: 1.2rem;
@@ -376,7 +367,7 @@
     color: #d6d0ca;
   }
 
-  /* ---------- Botões do kit (PLAY vermelho): moldura creme dupla, listras e relevo ---------- */
+  /*botões*/
   .game-btn {
     position: relative;
     isolation: isolate;
@@ -401,7 +392,6 @@
     cursor: pointer;
     transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
   }
-  /* listras horizontais no topo do botão */
   .game-btn::before {
     content: "";
     position: absolute;
@@ -414,7 +404,6 @@
     background: repeating-linear-gradient(180deg, rgba(243, 223, 166, .35) 0 1px, transparent 1px 4px);
     pointer-events: none;
   }
-  /* filete interno */
   .game-btn::after {
     content: "";
     position: absolute;
@@ -433,9 +422,12 @@
       0 14px 28px rgba(0, 0, 0, .5);
   }
   .game-btn:active { transform: translateY(0); }
-  .game-btn:focus-visible { outline: 2px solid #fff; outline-offset: 5px; }
+  .game-btn:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 5px;
+  }
 
-  /* ---------- Imagens dos cards: coloque os arquivos na mesma pasta desta página ---------- */
+  /*imagens dos cards*/
   .game-half.foguete .game-media::before { background-image: url('foguetesjogobanner.png'); }
   .game-half.quiz .game-media::before { background-image: url('desafiocosmicobanner.png'); }
 
@@ -468,6 +460,7 @@
 </head>
 <body>
 
+<!--navbar-->
 <header>
   <ul class="nav">
     <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
@@ -482,16 +475,15 @@
 </header>
 
 <main>
-
-  <!-- Banner -->
+  <!--banner-->
   <section class="jogos-hero">
     <h1 class="hero-title">Escolha sua missão</h1>
     <p class="hero-desc">Monte um foguete e conduza a viagem, ou teste o quanto você sabe sobre o Universo.</p>
   </section>
 
+  <!--grade dos dois jogos-->
   <div class="split-screen">
-
-    <!-- Jogo 1: Foguetes -->
+    <!--jogo 1: foguetes-->
     <section class="game-half foguete">
       <div class="game-media" aria-hidden="true"></div>
       <div class="game-badge" aria-hidden="true">
@@ -510,7 +502,7 @@
       </div>
     </section>
 
-    <!-- Jogo 2: Quiz -->
+    <!--jogo 2: quiz-->
     <section class="game-half quiz">
       <div class="game-media" aria-hidden="true"></div>
       <div class="game-badge" aria-hidden="true">
@@ -527,9 +519,7 @@
         <a href="desafio-cosmico.html" class="game-btn">Iniciar Desafio</a>
       </div>
     </section>
-
   </div>
-
 </main>
 
 <footer>

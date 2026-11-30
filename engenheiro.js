@@ -5,7 +5,7 @@
 
   /* ---------- dados do jogo ---------- */
   function lerConfig() {
-    // Opcional: se você expôs window.svGame no HTML, ele tem prioridade.
+    // Opcional: se você expôs window.svGame no HTML, ele tem prioridade
     if (window.svGame?.config) return window.svGame.config();
     try {
       const saved = JSON.parse(localStorage.getItem(STORAGE_CONFIG) || "{}");

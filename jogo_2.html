@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="Monte seu foguete e explore o Sistema Solar" name="description"/><title>Saturn V — Jogo</title><link href="fonts/fonts.css" rel="stylesheet"><link href="favicon.svg" rel="icon" type="image/svg+xml">
+<html lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="Monte seu foguete e explore o Sistema Solar" name="description"/><title>Saturn V · Quasar</title><link href="fonts/fonts.css" rel="stylesheet"><link href="favicon.svg" rel="icon" type="image/svg+xml">
 <header>
   <ul class="nav">
     <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
@@ -72,7 +72,6 @@ html, body {
 
 /* =========================================================
    SATURN V — estilos
-   Tema: espaço profundo, azul e roxo
    ========================================================= */
 
 .rg-app {
@@ -1604,9 +1603,7 @@ html, body {
 }
 
 /* =========================================================================
-   SATURN V — REDESIGN 2026 · "Mission Control / Observatório"
-   Camada visual adicionada ao final: só sobrescreve aparência.
-   Nenhuma classe/ID usada pelo JavaScript foi renomeada ou removida.
+   SATURN V 
    ========================================================================= */
 
 html, body { background: #03060f; }
@@ -1638,7 +1635,7 @@ html, body { background: #03060f; }
     radial-gradient(ellipse 60% 40% at 0% 100%, rgba(56, 217, 255, 0.08), transparent 60%),
     linear-gradient(180deg, #03060f 0%, #050b1d 55%, #03060f 100%);
 }
-/* grade técnica discreta ao fundo */
+/* grade técnica ao fundo */
 .rg-cosmos::after {
   content: "";
   position: absolute;
@@ -1841,12 +1838,12 @@ html, body { background: #03060f; }
 .rg-result__stats b { font-family: var(--rg-font-mono); color: var(--rg-cyan); }
 
 /* =========================================================================
-   PÁGINA INICIAL — céu original em CSS, sem arte incorporada de terceiros
+   PÁGINA INICIAL — céu original em CSS, sem arte de terceiros
    ========================================================================= */
 
 
 
-/* Camada de contraste sobre a arte original, sem substituí-la. */
+/* Camada de contraste sobre a arte original */
 
 
 #app { transition: opacity 0.65s ease 0.12s; }
@@ -1859,7 +1856,7 @@ html, body { background: #03060f; }
 
 
 /* =========================================================================
-   ACABAMENTO DE LEGIBILIDADE, NAVEGAÇÃO E ÍCONES VETORIAIS
+   ACABAMENTO DE LEGIBILIDADE NAVEGAÇÃO E ÍCONES VETORIAIS
    ========================================================================= */
 .rg-app { --rg-text: #f3f7ff; --rg-muted: #c1d0e8; --rg-font-body: "Public Sans", "Segoe UI", sans-serif; --rg-font-mono: "DM Mono", ui-monospace, monospace; }
 .rg-app, .rg-app button { font-family: var(--rg-font-body); }
@@ -1918,8 +1915,7 @@ html, body { background: #03060f; }
 
 
 /* ========================================================================
-   SATURN V — RETRO SPACE / CASSETTE FUTURISM DESIGN SYSTEM
-   Camada visual final. Não altera a lógica nem os seletores de interação.
+   SATURN V  RETRO SPACE 
    ======================================================================== */
 :root {
   color-scheme: dark;
@@ -1947,10 +1943,10 @@ html, body { min-height: 100%; background: var(--sv-void-deep); }
 body { color: var(--sv-cream); font-family: var(--sv-body); }
 button, input { font: inherit; }
 
-/* Intro: logotipo em destaque + dossiê Apollo */
+/* Intro: logotipo em destaque + dados do Apollo */
 
 
-/* App shell and dot-matrix night sky */
+/* estrutura do céu estrelado */
 .rg-app {
   --rg-bg: var(--sv-void); --rg-bg-2: var(--sv-void-deep); --rg-panel: rgba(30,33,45,.94); --rg-panel-2: rgba(67,83,107,.44);
   --rg-border: rgba(245,230,196,.22); --rg-border-strong: rgba(245,230,196,.58);
@@ -1999,7 +1995,7 @@ button, input { font: inherit; }
 .rg-btn--sm { font-size:9px; padding:9px 13px; }
 .rg-btn:focus-visible,.rg-tab:focus-visible,.rg-seg__opt:focus-visible,.rg-dest:focus-visible,.rg-site:focus-visible,.rg-swatch:focus-visible { outline:2px solid var(--sv-teal); outline-offset:3px; }
 
-/* Hangar test bench */
+/* Hangar espaço de testes */
 .rg-preview { border:1px solid rgba(245,230,196,.35)!important; border-radius:15px!important; background:radial-gradient(ellipse at 50% 84%,rgba(235,137,40,.15),transparent 45%),linear-gradient(180deg,#1b202b,#11141c 82%)!important; box-shadow:inset 0 0 0 5px rgba(245,230,196,.035),inset 0 0 60px rgba(0,0,0,.38)!important; }
 .rg-preview::before { content:"SATURN V"; position:absolute; top:14px; left:15px; padding:6px 9px; border:1px solid rgba(245,230,196,.36); border-left:3px solid var(--sv-orange); color:var(--sv-cream); background:rgba(22,24,33,.78); font:9px var(--sv-mono); letter-spacing:.13em; }
 .rg-preview__glow { background:radial-gradient(circle,rgba(132,185,172,.17),transparent 62%); }
@@ -2037,7 +2033,7 @@ button, input { font: inherit; }
 .rg-input { color:var(--sv-cream); background:#151821; border:1px solid rgba(245,230,196,.34); border-radius:7px; font-family:var(--sv-mono); }
 .rg-input:focus { border-color:var(--sv-teal); box-shadow:0 0 0 3px rgba(132,185,172,.13); }
 
-/* Mission selection, segmented orbit frames and diagnostic meters */
+/* seleção de missão, quadros da orbita e indicadores dos diagnósticos */
 .rg-mission { gap:15px; }
 .rg-mission__head { align-items:center; }
 .rg-diag { padding:18px; }
@@ -2087,7 +2083,7 @@ button, input { font: inherit; }
 .rg-btn--launch { border-radius:9px; padding:14px 24px; animation:sv-launch-pulse 2.6s ease-in-out infinite; }
 
 
-/* Flight instrumentation */
+/* instrumentos de voo usados para monitorar a altitude, velocidade, orientação e sistemas  */
 .rg-launch { background:#101219; }
 .rg-scene { background-color:#101219; }
 .rg-hud { gap:8px; }
@@ -2108,7 +2104,7 @@ button, input { font: inherit; }
 .rg-result__badge.is-bad { color:var(--sv-red); }
 .rg-ui-icon { color:inherit; stroke:currentColor; }
 
-/* Mobile adjustments: keep controls, launchbar and HUD inside the viewport */
+/* Ajustes para dispositivos móveis manter controles, barra de lançamento e HUD dentro da área de visualização */
 @media (max-width: 859px) {
 
 
@@ -2548,8 +2544,7 @@ html,body{min-height:100%;margin:0}
 </div>
 </div><script>
 /* =========================================================
-   SATURN V — mini jogo de lançamento de foguetes
-   JavaScript puro (sem bibliotecas)
+   SATURN V  JavaScript puro (sem bibliotecas)
    ========================================================= */
 
 const STORAGE_CONFIG = "saturn-v:config";
@@ -3396,8 +3391,7 @@ function rocketSVG(c, uid) {
 }
 
 /* =========================================================
-   SONS (Web Audio API — gerados por código, sem arquivos)
-   Para começar sem som, troque DEFAULT_SOUND para false.
+   SONS (Web Audio API  gerados por código sem arquivos)
    ========================================================= */
 const DEFAULT_SOUND = true;
 const STORAGE_SOUND = "saturn-v:sound";
@@ -3450,7 +3444,7 @@ const sfx = (() => {
     osc.stop(t + dur + 0.05);
   }
 
-  /* ruído (explosões, pancadas, vento) */
+  /* ruído (explosões, pancadas e  vento) */
   function noise(dur, o = {}) {
     if (!ensure()) return;
     const t = ctx.currentTime;

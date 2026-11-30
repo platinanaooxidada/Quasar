@@ -1,4 +1,4 @@
-/* === PAINEL INFERIOR DO HANGAR: CHECKLIST + ENGENHEIRO === */
+/* === PAINEL INFERIOR DO HANGAR CHECKLIST + ENGENHEIRO CHARLES  === */
 .sv-eng-section {
   width: 100%;
   max-width: 1180px;
@@ -191,7 +191,7 @@
   font-size: 11.5px;
   color: #9be0ff;
 }
-/* === MÉTRICAS E BARRINHAS DO CHECKLIST APRIMORADO === */
+/* === MÉTRICAS E BARRINHAS DO CHECKLIST MELHORADO === */
 .sv-check-top {
   display: flex;
   align-items: center;
@@ -247,7 +247,7 @@
 .sv-check-item.is-bad .sv-check-meter > i {
   background: linear-gradient(90deg, #e63946, #ff8a1a);
 }
-/* === DICA DE DÚVIDA DO ENGENHEIRO CHARLES === */
+/* === DICA DE DÚVIDA (POSSÍVEIS) DO ENGENHEIRO CHARLES === */
 .sv-eng-avatar-wrap {
   position: relative;
   flex-shrink: 0;
@@ -406,7 +406,7 @@
   display: grid;
 }
 
-/* Esconde os 3 cartões antigos da Missão (os dados agora vêm de computeStats) */
+/* Esconde os 3 cartões do antigo checklist da Missão (os dados agora vêm de computeStats) */
 .rg-diag__list { display: none !important; }
 
 .sv-mission-back-bar { margin: 0; }
@@ -420,7 +420,7 @@
 [data-action="to-mission"] span::first-letter {
   text-transform: uppercase !important;
 }
-/* esconde o "← Hangar" nativo da Missão */
+/* esconde o "←Hangar" nativo da Missão */
 .rg-mission__head [data-action="to-hangar"] {
   display: none;
 }
