@@ -35,10 +35,7 @@ body {
   overflow-x: hidden;
 }
 
-/* =====================================
-   BANNER
-===================================== */
-
+/*banner*/
 .banner {
   position: relative;
   overflow: hidden;
@@ -59,8 +56,7 @@ body {
   z-index: -1;
 }
 
-/* Imagem de fundo do banner (coloque bannerhome.png na mesma pasta) */
-
+/*imagem de fundo do banner*/
 .banner-img {
   position: absolute;
   inset: 0;
@@ -71,8 +67,7 @@ body {
   pointer-events: none;
 }
 
-/* Feixe de luz */
-
+/*feixe de luz*/
 .feixe {
   position: absolute;
   inset: 0;
@@ -120,8 +115,7 @@ body {
   );
 }
 
-/* Semana do DS */
-
+/*semana do ds*/
 .semana {
   grid-column: 1 / -1;
   text-align: center;
@@ -134,8 +128,7 @@ body {
   padding: .2rem 1rem;
 }
 
-/* Logo */
-
+/*logo*/
 .palco {
   position: relative;
   width: 100%;
@@ -185,10 +178,7 @@ body {
   }
 }
 
-/* =====================================
-   ÁREA DOS CARDS
-===================================== */
-
+/*área dos cards*/
 .explorar {
   position: relative;
   z-index: 2;
@@ -213,8 +203,7 @@ body {
   margin-bottom: 2.3rem;
 }
 
-/* Cards em destaque */
-
+/*cards em destaque*/
 .destaques {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -222,8 +211,7 @@ body {
   margin-bottom: 5rem;
 }
 
-/* Cards: mesma moldura da biblioteca (borda creme fina + marcas laranja e vermelha) */
-
+/*cards*/
 .card {
   position: relative;
   display: flex;
@@ -280,8 +268,7 @@ body {
   pointer-events: none;
 }
 
-/* Cards grandes */
-
+/*cards grandes*/
 .card-destaque {
   min-height: 390px;
 }
@@ -346,8 +333,7 @@ body {
   font-size: 15px;
 }
 
-/* Botão: o mesmo link lilás da biblioteca */
-
+/*botão*/
 .btn {
   display: inline-flex;
   align-items: center;
@@ -380,10 +366,7 @@ body {
   transform: translateY(-2px);
 }
 
-/* =====================================
-   ARTIGOS — CARDS MENORES
-===================================== */
-
+/*artigos - cards menores*/
 .artigos {
   margin-bottom: 6rem;
 }
@@ -409,12 +392,7 @@ body {
   flex: 1;
 }
 
-/* =====================================
-   APARÊNCIA DOS CARDS (referências do kit retrô)
-===================================== */
-
-/* Biblioteca e Jogos: aba azul-ardósia com barras vermelha e creme nas laterais */
-
+/*aparência dos cards*/
 .destaques {
   gap: 2.2rem;
 }
@@ -453,7 +431,7 @@ body {
   box-shadow: 0 16px 44px rgba(0,0,0,.5);
 }
 
-/* barra vermelha à esquerda + traço creme curtinho */
+/*barra vermelha à esquerda*/
 .card-destaque::before {
   content: "";
   position: absolute;
@@ -479,7 +457,7 @@ body {
   pointer-events: none;
 }
 
-/* barra creme à direita */
+/*barra creme à direita*/
 .card-destaque::after {
   content: "";
   position: absolute;
@@ -493,8 +471,7 @@ body {
   pointer-events: none;
 }
 
-/* Artigos: moldura de linhas finas em camadas + brilho diagonal no canto */
-
+/*cards de artigos*/
 .card-artigo {
   background: #0a0d17;
   border: 2px solid rgba(165,195,245,.9);
@@ -521,16 +498,14 @@ body {
   pointer-events: none;
 }
 
-/* Links dos cards grandes: só o texto, sem container */
-
+/*links dos cards grandes*/
 .card-destaque:hover .btn,
 .card-destaque:focus-visible .btn {
   background: none;
   transform: translateX(4px);
 }
 
-/* "Ler artigo →": só o texto, sem container */
-
+/*links dos artigos*/
 .card-artigo .btn {
   padding: 0;
   background: none;
@@ -544,10 +519,7 @@ body {
   transform: translateX(4px);
 }
 
-/* =====================================
-   TRANSIÇÃO DOS CARDS
-===================================== */
-
+/*transição dos cards*/
 #transicao {
   position: fixed;
   inset: 0;
@@ -584,10 +556,7 @@ body.saindo .card.escolhido {
   box-shadow: 0 20px 60px rgba(0,0,0,.8);
 }
 
-/* =====================================
-   SOBRE O PROJETO
-===================================== */
-
+/*sobre o projeto*/
 .container {
   max-width: 850px;
   margin: 0 auto;
@@ -618,8 +587,7 @@ body.saindo .card.escolhido {
   margin: 0 auto;
 }
 
-/* Créditos */
-
+/*créditos*/
 .creditos-lista {
   display: flex;
   flex-wrap: wrap;
@@ -646,7 +614,7 @@ body.saindo .card.escolhido {
   color: var(--orange);
 }
 
-/* Fundo da página: do alaranjado ao roxo escuro */
+/*fundo da página*/
 html {
   min-height: 100%;
   background-color: #05030a;
@@ -673,10 +641,7 @@ footer {
   letter-spacing: .06em;
 }
 
-/* =====================================
-   RESPONSIVIDADE
-===================================== */
-
+/*responsividade*/
 @media (max-width: 860px) {
   .feixe i { left: 62%; }
 
@@ -762,7 +727,6 @@ footer {
     margin-bottom: 0;
   }
 
-
   .container {
     padding: 2rem 1.4rem 4rem;
   }
@@ -812,10 +776,7 @@ footer {
 
 <canvas id="estrelas" aria-hidden="true"></canvas>
 
-<!-- =====================================
-     BANNER
-===================================== -->
-
+<!--banner-->
 <header class="banner">
   <div class="banner-img" aria-hidden="true"></div>
 
@@ -906,15 +867,12 @@ footer {
 
 <div class="corpo">
 
-<!-- =====================================
-     CARDS DE NAVEGAÇÃO
-===================================== -->
-
+<!--cards de navegação-->
 <main class="explorar">
 
   <section class="destaques" aria-label="Áreas principais">
 
-    <!-- BIBLIOTECA -->
+    <!--biblioteca-->
     <a class="card card-destaque" href="biblioteca.html">
       <div class="card-img">
         <img src="card-biblioteca.jpg" alt="Biblioteca de conteúdos espaciais" loading="lazy">
@@ -930,7 +888,7 @@ footer {
       </div>
     </a>
 
-    <!-- INTRO JOGOS -->
+    <!--intro jogos-->
     <a class="card card-destaque" href="introjogo.html">
       <div class="card-img">
         <img src="card-jogos.jpg" alt="Jogos de astronomia" loading="lazy">
@@ -948,10 +906,7 @@ footer {
 
   </section>
 
-  <!-- =====================================
-       ARTIGOS
-  ===================================== -->
-
+  <!--artigos-->
   <section class="artigos" id="artigos">
     <h2 class="secao-titulo">Explore o universo</h2>
     <p class="secao-intro">
@@ -960,7 +915,7 @@ footer {
 
     <div class="artigos-grid">
 
-      <!-- SISTEMA SOLAR -->
+      <!--sistema solar-->
       <a class="card card-artigo" href="intera-o-sistema-solar-main/sistema-solar.html">
         <div class="card-img">
           <img src="card-sistemasolar.jpg" alt="Sistema Solar" loading="lazy">
@@ -975,7 +930,7 @@ footer {
         </div>
       </a>
 
-      <!-- BIG BANG -->
+      <!--big bang-->
       <a class="card card-artigo" href="bigbang.html">
         <div class="card-img">
           <img src="card-bigbang.jpg" alt="Big Bang" loading="lazy">
@@ -990,7 +945,7 @@ footer {
         </div>
       </a>
 
-      <!-- EXPEDIÇÕES -->
+      <!--expedições-->
       <a class="card card-artigo" href="expedições.html">
         <div class="card-img">
           <img src="card-expedicoes.jpg" alt="Expedições espaciais" loading="lazy">
@@ -1005,7 +960,7 @@ footer {
         </div>
       </a>
 
-      <!-- ASTROFÍSICA -->
+      <!--astrofísica-->
       <a class="card card-artigo" href="astrofisica.html">
         <div class="card-img">
           <img src="card-astrofisica.jpg" alt="Astrofísica" loading="lazy">
@@ -1020,7 +975,7 @@ footer {
         </div>
       </a>
 
-      <!-- FOGUETES -->
+      <!--foguetes-->
       <a class="card card-artigo" href="foguetes.html">
         <div class="card-img">
           <img src="card-foguetes.jpg" alt="Foguetes" loading="lazy">
@@ -1040,10 +995,7 @@ footer {
 
 </main>
 
-<!-- =====================================
-     SOBRE E CRÉDITOS
-===================================== -->
-
+<!--sobre e créditos-->
 <div class="container">
 
   <section class="sobre-section" id="sobre">
@@ -1084,12 +1036,8 @@ footer {
 
 <div id="transicao" aria-hidden="true"></div>
 
-<!-- =====================================
-     JAVASCRIPT
-===================================== -->
-
 <script>
-/* Estrelas piscando */
+/*estrelas piscando*/
 (() => {
   const cv = document.getElementById('estrelas');
   const ctx = cv.getContext('2d');
@@ -1163,7 +1111,7 @@ footer {
   requestAnimationFrame(loop);
 })();
 
-/* Transição dos cards */
+/*transição dos cards*/
 (() => {
   const cards = [...document.querySelectorAll('.card')];
   const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
